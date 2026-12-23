@@ -11,6 +11,8 @@ wage regression with hand-derived robust standard errors and formal hypothesis t
 Also: **[AI & Automation](#ai--automation)**, five systems I designed and built with AI coding agents, including a
 multi-agent content team, a workflow app and an LLM council.
 
+See it in pictures: **[The Saiikhotic Network showcase](https://github.com/saiikhotichub/saiikhotic-network)**.
+
 ## Projects
 
 - **[NBA Stat Projections](nba/)** — per-game scoring/rebounding/assist rates
